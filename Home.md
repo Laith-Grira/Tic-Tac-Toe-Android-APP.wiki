@@ -1,4 +1,4 @@
-**Welcome to the Assignment_5 wiki!**
+**Welcome to Tic-Tac-Toe Android App wiki!**
 
 > This assignment is about a mobile app, which is a TicTacToe game 3x3.
 > Since we did a fully java code of TicTacToe game in my previous ITI 1121 class, I got the idea of making this game in a mobile app.
